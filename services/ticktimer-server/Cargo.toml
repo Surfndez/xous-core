@@ -7,7 +7,7 @@ description = "Provide high-resolution, non-rollover system time"
 
 [dependencies]
 xous = { path = "../../xous-rs" }
-heapless = "0.5"
+heapless = "0.9"
 log-server = { path = "../log-server" }
 log = "0.4"
 
