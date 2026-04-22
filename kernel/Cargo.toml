@@ -25,7 +25,7 @@ default = ["print-panics", "debug-print"]
 
 [target.'cfg(any(windows, unix))'.dependencies]
 lazy_static = "1.4"
-rand = "0.7"
+rand = "0.8"
 hex = "0.4"
 debug-here = "0.2.2"
 
